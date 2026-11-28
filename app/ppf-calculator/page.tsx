@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Free PPF Calculator | FinanceTools',
+    title: 'Free PPF Calculator | SmartMoneyTools',
     description:
       'Calculate PPF maturity amount, investment returns and estimated interest earned instantly with our free online PPF calculator.',
     type: 'website',

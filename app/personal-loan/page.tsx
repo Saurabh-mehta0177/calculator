@@ -11,6 +11,6 @@ keywords: [ 'Personal Loan Calculator', 'Personal Loan EMI Calculator', 'Persona
 
 alternates: { canonical: '/personal-loan-calculator', },
 
-openGraph: { title: 'Free Personal Loan EMI Calculator | FinanceTools', description: 'Calculate personal loan EMI, total interest and monthly repayments instantly with our free online calculator.', type: 'website', }, }
+openGraph: { title: 'Free Personal Loan EMI Calculator | SmartMoneyTools', description: 'Calculate personal loan EMI, total interest and monthly repayments instantly with our free online calculator.', type: 'website', }, }
 
 export default function PersonalLoanPage() { return <PersonalLoanCalculator /> }

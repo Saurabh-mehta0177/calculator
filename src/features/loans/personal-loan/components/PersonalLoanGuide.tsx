@@ -173,7 +173,7 @@ export default function PersonalLoanGuide() {
           </p>
 
           <Link
-            href="/personal-loan-calculator"
+            href="/personal-loan"
             className="mt-7 inline-flex rounded-xl bg-white px-6 py-3 text-sm font-extrabold text-violet-800 shadow-lg transition hover:-translate-y-1"
           >
             Calculate Personal Loan EMI →
@@ -341,7 +341,7 @@ export default function PersonalLoanGuide() {
         </p>
 
         <Link
-          href="/personal-loan-calculator"
+          href="/personal-loan"
           className="mt-5 inline-flex rounded-xl bg-violet-600 px-6 py-3 text-sm font-bold text-white hover:bg-violet-700"
         >
           Calculate Your Personal Loan →
@@ -459,7 +459,7 @@ export default function PersonalLoanGuide() {
         </p>
 
         <Link
-          href="/personal-loan-calculator"
+          href="/personal-loan"
           className="mt-6 inline-flex rounded-xl bg-white px-7 py-3.5 text-sm font-extrabold text-violet-800 shadow-lg transition hover:-translate-y-1"
         >
           Open Personal Loan Calculator →

@@ -16,7 +16,7 @@ import type {
   CalculationHistoryItem,
 } from "@/lib/calculator/types";
 
-const STORAGE_KEY = "financetools-scientific-v1";
+const STORAGE_KEY = "SmartMoneyTools-scientific-v1";
 
 export default function ScientificCalculator() {
   const [expression, setExpression] = useState("");

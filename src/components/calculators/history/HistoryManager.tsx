@@ -42,7 +42,7 @@ export default function HistoryManager() {
     const link = document.createElement("a");
 
     link.href = url;
-    link.download = "financetools-history.csv";
+    link.download = "SmartMoneyTools-history.csv";
     link.click();
 
     URL.revokeObjectURL(url);

@@ -131,7 +131,7 @@ export default function WhyChooseUs() {
               />
 
               <span className="text-xs font-medium text-gray-400 dark:text-gray-500">
-                FinanceTools Benefit {index + 1}
+                SmartMoneyTools Benefit {index + 1}
               </span>
 
             </div>
@@ -155,7 +155,7 @@ export default function WhyChooseUs() {
 
         <p className="mx-auto mt-2 max-w-2xl text-sm leading-7 text-gray-600 dark:text-gray-400">
           From calculating monthly loan EMIs to estimating long-term
-          savings and investment growth, FinanceTools helps you
+          savings and investment growth, SmartMoneyTools helps you
           understand important financial numbers before making decisions.
         </p>
 

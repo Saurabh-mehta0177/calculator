@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "One Rupee Saving Challenge – Daily & 52 Week Savings Tracker",
 
   description:
-    "Start the One Rupee Challenge with FinanceTools. Track daily ₹10 savings, weekly ₹100 savings, 52-week saving goals, no-spend challenges and saving progress.",
+    "Start the One Rupee Challenge with SmartMoneyTools. Track daily ₹10 savings, weekly ₹100 savings, 52-week saving goals, no-spend challenges and saving progress.",
 
   keywords: [
     "one rupee challenge",
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "One Rupee Challenge | FinanceTools",
+    title: "One Rupee Challenge | SmartMoneyTools",
     description:
       "Build a saving habit with daily, weekly and 52-week saving challenges.",
     url: `${SITE_URL}/tools/one-rupee-challenge`,
-    siteName: "FinanceTools",
+    siteName: "SmartMoneyTools",
     type: "website",
   },
 
@@ -64,9 +64,9 @@ const faqItems = [
       "Saving ₹100 every week for 52 weeks gives ₹5,200.",
   },
   {
-    question: "Does FinanceTools store my savings?",
+    question: "Does SmartMoneyTools store my savings?",
     answer:
-      "No. FinanceTools only tracks the amounts you enter. Your progress is stored locally in your browser.",
+      "No. SmartMoneyTools only tracks the amounts you enter. Your progress is stored locally in your browser.",
   },
   {
     question: "Is the One Rupee Challenge free?",
@@ -140,7 +140,7 @@ export default function OneRupeeChallengePage() {
           The One Rupee Saving Challenge is a simple way to
           develop consistent saving habits. Start with small
           amounts and track your daily savings, weekly goals
-          and overall progress using FinanceTools.
+          and overall progress using SmartMoneyTools.
         </p>
 
         <h3 className="mt-8 text-xl font-bold text-slate-900">

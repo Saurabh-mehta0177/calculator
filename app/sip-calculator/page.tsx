@@ -11,6 +11,6 @@ keywords: [ 'SIP Calculator', 'SIP Returns Calculator', 'Mutual Fund SIP Calcula
 
 alternates: { canonical: '/sip-calculator', },
 
-openGraph: { title: 'Free SIP Calculator | FinanceTools', description: 'Calculate SIP returns, total investment and estimated future wealth instantly with our free online SIP Calculator.', type: 'website', }, }
+openGraph: { title: 'Free SIP Calculator | SmartMoneyTools', description: 'Calculate SIP returns, total investment and estimated future wealth instantly with our free online SIP Calculator.', type: 'website', }, }
 
 export default function SIPPage() { return <SIPCalculator /> }

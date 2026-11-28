@@ -11,6 +11,6 @@ keywords: [ 'Home Loan Calculator', 'Home Loan EMI Calculator', 'Home EMI Calcul
 
 alternates: { canonical: '/home-loan-calculator', },
 
-openGraph: { title: 'Free Home Loan EMI Calculator | FinanceTools', description: 'Calculate monthly home loan EMI, total interest and repayment amount instantly with our free online calculator.', type: 'website', }, }
+openGraph: { title: 'Free Home Loan EMI Calculator | SmartMoneyTools', description: 'Calculate monthly home loan EMI, total interest and repayment amount instantly with our free online calculator.', type: 'website', }, }
 
 export default function HomeLoanPage() { return <HomeLoanCalculator /> }

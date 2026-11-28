@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import CalculatorLayout from "@/components/calculators/CalculatorLayout";
 
 export const metadata: Metadata = {
-  title: "Ultimate Scientific Calculator Online | FinanceTools",
+  title: "Ultimate Scientific Calculator Online | SmartMoneyTools",
 
   description:
     "Free advanced online calculator with scientific functions, geometry, statistics, programmer tools, engineering conversions, financial calculations and graphing.",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Ultimate Calculator | FinanceTools",
+    title: "Ultimate Calculator | SmartMoneyTools",
     description:
       "Explore scientific, geometry, statistics, programmer and financial calculators.",
     type: "website",

@@ -7,13 +7,13 @@
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 
-const contactEmail = "contact@financetools.com";
+const contactEmail = "contact@SmartMoneyTools.com";
 
 const contactTopics = [
   {
     title: "General Enquiries",
     description:
-      "Questions about FinanceTools, our website or the financial tools available on the platform.",
+      "Questions about SmartMoneyTools, our website or the financial tools available on the platform.",
   },
   {
     title: "Calculator Support",
@@ -44,9 +44,9 @@ const contactTopics = [
 
 const faqs = [
   {
-    question: "How can I contact FinanceTools?",
+    question: "How can I contact SmartMoneyTools?",
     answer:
-      "You can use the contact form on this page to prepare an email or contact us directly at contact@financetools.com. Please check that the email address is correct before sending your enquiry.",
+      "You can use the contact form on this page to prepare an email or contact us directly at contact@SmartMoneyTools.com. Please check that the email address is correct before sending your enquiry.",
   },
   {
     question: "How do I report a financial calculator error?",
@@ -127,7 +127,7 @@ export default function ContactPage() {
             <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
               Whether you need help understanding a calculator, want to report
               a technical issue or have an idea for a new financial tool, this
-              page is the place to get in touch with FinanceTools.
+              page is the place to get in touch with SmartMoneyTools.
             </p>
 
             <div className="mt-9 flex flex-wrap justify-center gap-3 text-sm">

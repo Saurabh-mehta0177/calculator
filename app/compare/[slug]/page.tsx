@@ -29,12 +29,12 @@ export async function generateMetadata({
 
   if (!config) {
     return {
-      title: "Comparison Not Found | FinanceTools",
+      title: "Comparison Not Found | SmartMoneyTools",
     };
   }
 
   return {
-    title: `${config.title} | FinanceTools`,
+    title: `${config.title} | SmartMoneyTools`,
 
     description: config.description,
 
@@ -43,7 +43,7 @@ export async function generateMetadata({
     },
 
     openGraph: {
-      title: `${config.title} | FinanceTools`,
+      title: `${config.title} | SmartMoneyTools`,
       description: config.description,
       type: "website",
     },

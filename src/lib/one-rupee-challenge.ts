@@ -31,7 +31,7 @@ export interface ChallengeState {
   avoidedSpending: number;
 }
 
-export const STORAGE_KEY = "financetools-one-rupee-v1";
+export const STORAGE_KEY = "SmartMoneyTools-one-rupee-v1";
 
 export const DEFAULT_CHALLENGE_STATE: ChallengeState = {
   type: "daily",

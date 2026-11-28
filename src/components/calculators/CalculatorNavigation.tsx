@@ -232,7 +232,7 @@ export default function CalculatorNavigation({
           mt-7 text-center text-[10px]
           text-slate-600
         ">
-          FinanceTools Ultimate Suite
+          SmartMoneyTools Ultimate Suite
         </p>
 
       </aside>

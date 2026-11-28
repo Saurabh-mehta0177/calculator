@@ -172,7 +172,7 @@ export default function CIGuide() {
           </p>
 
           <Link
-            href="/compound-interest-calculator"
+            href="/compound-interest"
             className="mt-7 inline-flex rounded-xl bg-white px-6 py-3 text-sm font-extrabold text-emerald-800 shadow-lg transition hover:-translate-y-1"
           >
             Calculate Compound Interest →
@@ -350,7 +350,7 @@ export default function CIGuide() {
         </p>
 
         <Link
-          href="/compound-interest-calculator"
+          href="/compound-interest"
           className="mt-5 inline-flex rounded-xl bg-emerald-600 px-6 py-3 text-sm font-bold text-white hover:bg-emerald-700"
         >
           Calculate Your CI →
@@ -431,7 +431,7 @@ export default function CIGuide() {
         </div>
 
         <Link
-          href="/simple-interest-calculator"
+          href="/simple-interest"
           className="mt-5 inline-flex text-sm font-bold text-emerald-700 hover:underline dark:text-emerald-400"
         >
           Try Simple Interest Calculator →
@@ -494,7 +494,7 @@ export default function CIGuide() {
         </p>
 
         <Link
-          href="/compound-interest-calculator"
+          href="/compound-interest"
           className="mt-6 inline-flex rounded-xl bg-white px-7 py-3.5 text-sm font-extrabold text-emerald-800 shadow-lg transition hover:-translate-y-1"
         >
           Open Compound Interest Calculator →

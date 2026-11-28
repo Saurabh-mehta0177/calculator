@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Free Age Calculator Online | FinanceTools',
+    title: 'Free Age Calculator Online | SmartMoneyTools',
     description:
       'Calculate your exact age in years, months and days. Find your next birthday and total days lived instantly.',
     type: 'website',

@@ -91,7 +91,7 @@ const sections = [
     title: "7. User Responsibilities",
     content: (
       <>
-        <p>When using FinanceTools, you agree to:</p>
+        <p>When using SmartMoneyTools, you agree to:</p>
         <ul className="mt-3 list-disc space-y-2 pl-5">
           <li>Use the website only for lawful purposes.</li>
           <li>
@@ -148,7 +148,7 @@ const sections = [
     title: "11. Limitation of Liability",
     content: (
       <p>
-        To the extent permitted by applicable law, FinanceTools and its owners
+        To the extent permitted by applicable law, SmartMoneyTools and its owners
         or contributors are not responsible for losses or damages arising from
         the use of, inability to use, or reliance on this website, its
         calculators, content or third-party links. This includes decisions
@@ -226,7 +226,7 @@ export default function TermsPage() {
             {/* Introduction */}
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-8">
               <p className="text-base leading-7 text-slate-600 dark:text-slate-300">
-                Welcome to <strong className="text-slate-900 dark:text-white">FinanceTools</strong>.
+                Welcome to <strong className="text-slate-900 dark:text-white">SmartMoneyTools</strong>.
                 By accessing or using this website, you acknowledge that you
                 have read and agree to these Terms &amp; Conditions.
               </p>

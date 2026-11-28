@@ -280,7 +280,7 @@ export default function CalculatorLayout() {
               text-xs leading-6
               text-slate-500
             ">
-              FinanceTools Ultimate Calculator.
+              SmartMoneyTools Ultimate Calculator.
               Designed for educational and
               general calculation purposes.
             </p>

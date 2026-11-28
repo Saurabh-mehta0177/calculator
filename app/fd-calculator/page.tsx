@@ -16,7 +16,7 @@ keywords: [
 
 alternates: { canonical: '/fd-calculator', },
 
-openGraph: { title: 'Free FD Calculator | FinanceTools',
+openGraph: { title: 'Free FD Calculator | SmartMoneyTools',
   description: 'Calculate FD maturity amount and interest earned instantly.', type: 'website', }, }
 
 export default function FDCalculatorPage() { return <FDCalculator /> }

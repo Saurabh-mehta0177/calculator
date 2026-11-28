@@ -67,7 +67,7 @@ export default function Footer() {
 
             <Link
               href="/"
-              aria-label="FinanceTools homepage"
+              aria-label="SmartMoneyTools homepage"
               className="inline-flex items-center gap-3"
             >
 

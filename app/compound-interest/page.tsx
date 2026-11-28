@@ -11,6 +11,6 @@ keywords: [ 'Compound Interest Calculator', 'Compound Interest Formula', 'Compou
 
 alternates: { canonical: '/compound-interest-calculator', },
 
-openGraph: { title: 'Free Compound Interest Calculator | FinanceTools', description: 'Calculate compound interest, investment growth and final maturity amount instantly with our free online calculator.', type: 'website', }, }
+openGraph: { title: 'Free Compound Interest Calculator | SmartMoneyTools', description: 'Calculate compound interest, investment growth and final maturity amount instantly with our free online calculator.', type: 'website', }, }
 
 export default function CompoundInterestPage() { return <CompoundInterestCalculator /> }

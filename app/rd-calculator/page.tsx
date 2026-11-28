@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Free RD Calculator | FinanceTools',
+    title: 'Free RD Calculator | SmartMoneyTools',
     description:
       'Calculate RD maturity amount and interest earned instantly.',
     type: 'website',

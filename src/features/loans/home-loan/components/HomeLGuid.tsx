@@ -173,7 +173,7 @@ export default function HomeLoanGuide() {
           </p>
 
           <Link
-            href="/home-loan-calculator"
+            href="/home-loan"
             className="mt-7 inline-flex rounded-xl bg-white px-6 py-3 text-sm font-extrabold text-blue-800 shadow-lg transition hover:-translate-y-1"
           >
             Calculate Home Loan EMI →
@@ -342,7 +342,7 @@ export default function HomeLoanGuide() {
         </p>
 
         <Link
-          href="/home-loan-calculator"
+          href="/home-loan"
           className="mt-5 inline-flex rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white hover:bg-blue-700"
         >
           Calculate Your Home Loan →
@@ -461,7 +461,7 @@ export default function HomeLoanGuide() {
         </p>
 
         <Link
-          href="/home-loan-calculator"
+          href="/home-loan"
           className="mt-6 inline-flex rounded-xl bg-white px-7 py-3.5 text-sm font-extrabold text-blue-800 shadow-lg transition hover:-translate-y-1"
         >
           Open Home Loan Calculator →

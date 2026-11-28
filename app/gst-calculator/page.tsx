@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Free GST Calculator Online | FinanceTools',
+    title: 'Free GST Calculator Online | SmartMoneyTools',
     description:
       'Calculate GST, add or remove GST and find CGST, SGST and IGST instantly with our free online GST calculator.',
     type: 'website',

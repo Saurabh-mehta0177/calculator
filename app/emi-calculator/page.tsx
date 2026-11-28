@@ -11,6 +11,6 @@ keywords: [ 'EMI Calculator', 'Loan EMI Calculator', 'Monthly EMI Calculator', '
 
 alternates: { canonical: '/emi-calculator', },
 
-openGraph: { title: 'Free EMI Calculator | FinanceTools', description: 'Calculate monthly loan EMI, total interest and total repayment amount instantly with our free online EMI Calculator.', type: 'website', }, }
+openGraph: { title: 'Free EMI Calculator | SmartMoneyTools', description: 'Calculate monthly loan EMI, total interest and total repayment amount instantly with our free online EMI Calculator.', type: 'website', }, }
 
 export default function EMIPage() { return <EMICalculator /> }

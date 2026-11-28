@@ -11,6 +11,6 @@ keywords: [ 'Lumpsum Calculator', 'Lumpsum Returns Calculator', 'Mutual Fund Lum
 
 alternates: { canonical: '/lumpsum-calculator', },
 
-openGraph: { title: 'Free Lumpsum Calculator | FinanceTools', description: 'Calculate lumpsum investment returns, estimated maturity amount and future wealth instantly with our free online calculator.', type: 'website', }, }
+openGraph: { title: 'Free Lumpsum Calculator | SmartMoneyTools', description: 'Calculate lumpsum investment returns, estimated maturity amount and future wealth instantly with our free online calculator.', type: 'website', }, }
 
 export default function LumpsumPage() { return <LumpsumCalculator /> }

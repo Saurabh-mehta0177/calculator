@@ -16,19 +16,20 @@ import MoneyLeakDetectorPreview from '@/components/home/MoneyLeakDetectorPreview
 import FinancialRegretPreview from '@/components/home/FinancialRegretPreview'
 import OneRupeeChallengePreview from '@/components/home/OneRupeeChallengePreview'
 
+import HomeSchema from '@/components/seo/HomeSchema'
 // SEO Metadata
 export const metadata: Metadata = {
   metadataBase: new URL('https://smartmoneytools.xyz'),
 
   title: {
-    default: 'FinanceTools - Free Financial Calculators',
-    template: '%s | FinanceTools',
+    default: 'SmartMoneyTools - Free Financial Calculators',
+    template: '%s | SmartMoneyTools',
   },
 
   description:
-    'Calculate EMI, SIP, FD, RD, GST, loan payments and investment returns with free online financial calculators. Plan your money, track expenses and make smarter financial decisions.',
+    'Use free financial calculators to calculate EMI, SIP, FD, RD, GST and loan payments. Plan investments, estimate returns and make smarter financial decisions with Smart Money Tools.',
 
-  applicationName: 'FinanceTools',
+  applicationName: 'SmartMoneyTools',
 
   keywords: [
     'financial calculators',
@@ -49,26 +50,26 @@ export const metadata: Metadata = {
 
   authors: [
     {
-      name: 'FinanceTools',
+      name: 'SmartMoneyTools',
     },
   ],
 
-  creator: 'FinanceTools',
-  publisher: 'FinanceTools',
+  creator: 'SmartMoneyTools',
+  publisher: 'SmartMoneyTools',
 
   alternates: {
     canonical: '/',
   },
 
   openGraph: {
-    title: 'FinanceTools - Free Financial Calculators',
+    title: 'SmartMoneyTools - Free Financial Calculators',
 
     description:
       'Calculate, plan, save and grow. Explore free financial calculators for EMI, SIP, FD, RD, GST, investments and savings.',
 
     url: '/',
 
-    siteName: 'FinanceTools',
+    siteName: 'SmartMoneyTools',
 
     locale: 'en_IN',
 
@@ -79,7 +80,7 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'FinanceTools - Smart Financial Calculator',
+        alt: 'SmartMoneyTools - Smart Financial Calculator',
         type: 'image/png',
       },
     ],
@@ -88,14 +89,14 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
 
-    title: 'FinanceTools - Free Financial Calculators',
+    title: 'SmartMoneyTools - Free Financial Calculators',
 
     description:
       'Calculate, plan, save and grow with free online financial calculators.',
 
     images: {
       url: '/og-image.png',
-      alt: 'FinanceTools - Smart Financial Calculator',
+      alt: 'SmartMoneyTools - Smart Financial Calculator',
     },
   },
 
@@ -119,10 +120,11 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <MainLayout>
+       <HomeSchema />
       <main className="space-y-12">
 
         {/* HERO SECTION */}
-        <section aria-label="Welcome to FinanceTools">
+        <section aria-label="Welcome to SmartMoneyTools">
           <Hero />
         </section>
 
@@ -137,7 +139,7 @@ export default function Home() {
         </section>
 
         {/* WHY CHOOSE US */}
-        <section aria-label="Why choose FinanceTools">
+        <section aria-label="Why choose SmartMoneyTools">
           <WhyChooseUs />
         </section>
 

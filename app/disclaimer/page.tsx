@@ -206,10 +206,10 @@ export default function DisclaimerPage() {
                 us:
               </p>
               <a
-                href="mailto:contact@financetools.com"
+                href="mailto:contact@SmartMoneyTools.com"
                 className="mt-3 inline-flex font-medium text-blue-600 underline decoration-blue-300 underline-offset-4 transition hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300"
               >
-                contact@financetools.com
+                contact@SmartMoneyTools.com
               </a>
             </section>
 

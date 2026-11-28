@@ -5,11 +5,11 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About FinanceTools | Free Financial Calculators & Money Tools",
+  title: "About smartmoneytools | Free Financial Calculators & Money Tools",
   description:
-    "Discover FinanceTools, an online collection of financial calculators for loans, savings, investments and everyday money calculations. Learn about our tools, approach and purpose.",
+    "Discover smartmoneytools, an online collection of financial calculators for loans, savings, investments and everyday money calculations. Learn about our tools, approach and purpose.",
   keywords: [
-    "about FinanceTools",
+    "about smartmoneytools",
     "free financial calculators",
     "online financial tools",
     "EMI calculator",
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     "financial planning tools",
   ],
   openGraph: {
-    title: "About FinanceTools | Financial Calculators for Everyday Planning",
+    title: "About smartmoneytools | Financial Calculators for Everyday Planning",
     description:
-      "Learn how FinanceTools helps people explore loan payments, savings, investments and everyday financial calculations.",
+      "Learn how smartmoneytools helps people explore loan payments, savings, investments and everyday financial calculations.",
     type: "website",
   },
 };
@@ -99,19 +99,19 @@ const categories = [
 
 const faqs = [
   {
-    question: "What is FinanceTools?",
+    question: "What is SmartMoneyTools?",
     answer:
-      "FinanceTools is an online platform that brings together financial calculators and practical calculation tools. It helps users explore loan repayments, savings, investments and everyday financial calculations through simple inputs and understandable results.",
+      "SmartMoneyTools is an online platform that brings together financial calculators and practical calculation tools. It helps users explore loan repayments, savings, investments and everyday financial calculations through simple inputs and understandable results.",
   },
   {
-    question: "Who can use FinanceTools?",
+    question: "Who can use SmartMoneyTools?",
     answer:
-      "FinanceTools is designed for anyone who wants to understand a financial calculation. Students, salaried professionals, families, borrowers and people planning their savings may find the tools useful for exploring different financial scenarios.",
+      "SmartMoneyTools is designed for anyone who wants to understand a financial calculation. Students, salaried professionals, families, borrowers and people planning their savings may find the tools useful for exploring different financial scenarios.",
   },
   {
     question: "Are the financial calculators free to use?",
     answer:
-      "The calculators available on FinanceTools are intended to be accessible without a paid subscription. Individual tools may have their own features and limitations, which should be checked on the relevant calculator page.",
+      "The calculators available on smartmoneytools are intended to be accessible without a paid subscription. Individual tools may have their own features and limitations, which should be checked on the relevant calculator page.",
   },
   {
     question: "How accurate are the calculator results?",
@@ -119,9 +119,9 @@ const faqs = [
       "Results are mathematical estimates based on the information entered and the assumptions used by each calculator. Actual bank charges, tax treatment, investment returns and other financial outcomes may differ. Check the relevant calculator page for its formula and assumptions.",
   },
   {
-    question: "Does FinanceTools provide financial advice?",
+    question: "Does smartmoneytools provide financial advice?",
     answer:
-      "No. FinanceTools provides educational information and calculation tools. The results are not personalised financial, investment, tax or legal advice and should not be treated as a recommendation to make a particular financial decision.",
+      "No. smartmoneytools provides educational information and calculation tools. The results are not personalised financial, investment, tax or legal advice and should not be treated as a recommendation to make a particular financial decision.",
   },
   {
     question: "How can I report a calculation error?",
@@ -152,7 +152,7 @@ export default function AboutPage() {
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              FinanceTools brings together practical online calculators that
+              SmartMoneyTools brings together practical online calculators that
               help you explore the numbers behind loans, savings, investments
               and everyday financial decisions.
             </p>
@@ -207,7 +207,7 @@ export default function AboutPage() {
               <p>
                 Answering these questions can involve formulas, percentages,
                 interest rates and calculations that are not always easy to
-                work through manually. FinanceTools brings these calculations
+                work through manually. SmartMoneyTools brings these calculations
                 into one place so that users can explore different possibilities
                 without starting from scratch.
               </p>
@@ -419,7 +419,7 @@ export default function AboutPage() {
             </p>
 
             <p className="mt-4 text-base leading-8 text-slate-300">
-              FinanceTools aims to present financial estimates in a way that
+              SmartMoneyTools aims to present financial estimates in a way that
               helps users understand the relationship between their inputs and
               the numbers they see.
             </p>
@@ -479,7 +479,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Who Can Use FinanceTools */}
+      {/* Who Can Use SmartMoneyTools */}
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-blue-600">
@@ -492,7 +492,7 @@ export default function AboutPage() {
 
           <p className="mt-5 text-base leading-8 text-slate-600">
             Different people approach financial calculations for different
-            reasons. FinanceTools provides a starting point for exploring
+            reasons. SmartMoneyTools provides a starting point for exploring
             numbers that matter in everyday life.
           </p>
         </div>
@@ -545,7 +545,7 @@ export default function AboutPage() {
             </p>
 
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-              About FinanceTools
+              About SmartMoneyTools
             </h2>
 
             <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-slate-600">

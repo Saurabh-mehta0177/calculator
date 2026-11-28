@@ -73,7 +73,7 @@ export default function CalculatorHeader({
               text-base font-extrabold
               tracking-tight text-white sm:text-lg
             ">
-              FinanceTools
+              SmartMoneyTools
             </h1>
 
             <p className="text-[10px] text-slate-400 sm:text-xs">

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Financial Regret Calculator | FinanceTools',
+    title: 'Financial Regret Calculator | SmartMoneyTools',
     description:
       'Discover how your hypothetical monthly savings could have grown over time.',
     type: 'website',

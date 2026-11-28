@@ -10,6 +10,5 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
     },
     sitemap: 'https://smartmoneytools.xyz/sitemap.xml',
-    host: 'https://smartmoneytools.xyz',
   }
 }

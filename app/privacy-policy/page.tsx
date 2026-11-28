@@ -241,7 +241,7 @@ export default function PrivacyPolicyPage() {
                 A note about this policy:
               </strong>{" "}
               This page should describe the services and data practices that
-              are actually enabled on FinanceTools. Please verify the
+              are actually enabled on SmartMoneyTools. Please verify the
               calculator implementation, analytics, cookies and advertising
               setup before publishing.
             </p> 

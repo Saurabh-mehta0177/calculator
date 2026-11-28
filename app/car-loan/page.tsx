@@ -11,6 +11,6 @@ keywords: [ 'Car Loan Calculator', 'Car Loan EMI Calculator', 'Car EMI Calculato
 
 alternates: { canonical: '/car-loan-calculator', },
 
-openGraph: { title: 'Free Car Loan EMI Calculator | FinanceTools', description: 'Calculate monthly car loan EMI, total interest and repayment amount instantly with our free online calculator.', type: 'website', }, }
+openGraph: { title: 'Free Car Loan EMI Calculator | SmartMoneyTools', description: 'Calculate monthly car loan EMI, total interest and repayment amount instantly with our free online calculator.', type: 'website', }, }
 
 export default function CarLoanPage() { return <CarLoanCalculator /> }

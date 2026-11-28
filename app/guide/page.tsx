@@ -4,18 +4,18 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Financial Guides & Learning | FinanceTools",
+  title: "Financial Guides & Learning | SmartMoneyTools",
   description:
     "Learn how EMI, SIP and fixed deposits work with simple financial guides. Understand loan payments, regular investing and FD interest before using free financial calculators.",
   alternates: {
     canonical: "https://smartmoneytools.xyz/guide/",
   },
   openGraph: {
-    title: "Financial Guides & Learning | FinanceTools",
+    title: "Financial Guides & Learning | SmartMoneyTools",
     description:
       "Understand EMI, SIP and fixed deposits with simple financial guides, then explore the numbers with free financial calculators.",
     url: "https://smartmoneytools.xyz/guide/",
-    siteName: "FinanceTools",
+    siteName: "SmartMoneyTools",
     type: "website",
   },
 };

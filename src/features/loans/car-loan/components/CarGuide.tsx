@@ -172,7 +172,7 @@ export default function CarGuide() {
           </p>
 
           <Link
-            href="/car-loan-calculator"
+            href="/car-loan"
             className="mt-7 inline-flex rounded-xl bg-white px-6 py-3 text-sm font-extrabold text-emerald-800 shadow-lg transition hover:-translate-y-1"
           >
             Calculate Car Loan EMI →
@@ -339,7 +339,7 @@ export default function CarGuide() {
         </p>
 
         <Link
-          href="/car-loan-calculator"
+          href="/car-loan"
           className="mt-5 inline-flex rounded-xl bg-emerald-600 px-6 py-3 text-sm font-bold text-white hover:bg-emerald-700"
         >
           Calculate Your Car Loan →
@@ -457,7 +457,7 @@ export default function CarGuide() {
         </p>
 
         <Link
-          href="/car-loan-calculator"
+          href="/car-loan"
           className="mt-6 inline-flex rounded-xl bg-white px-7 py-3.5 text-sm font-extrabold text-emerald-800 shadow-lg transition hover:-translate-y-1"
         >
           Open Car Loan Calculator →

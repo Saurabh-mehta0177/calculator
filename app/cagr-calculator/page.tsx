@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Free CAGR Calculator | FinanceTools',
+    title: 'Free CAGR Calculator | SmartMoneyTools',
     description:
       'Calculate CAGR, annualized investment returns and compound annual growth rate instantly with our free online calculator.',
     type: 'website',

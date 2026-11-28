@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Free Percentage Calculator Online | FinanceTools',
+    title: 'Free Percentage Calculator Online | SmartMoneyTools',
     description:
       'Calculate percentages, percentage increase, decrease and percentage difference instantly with our free online calculator.',
     type: 'website',

@@ -8,7 +8,7 @@ export interface HistoryRecord {
 }
 
 export const HISTORY_KEY =
-  "financetools-universal-history-v1";
+  "SmartMoneyTools-universal-history-v1";
 
 export function createHistoryRecord(
   module: string,

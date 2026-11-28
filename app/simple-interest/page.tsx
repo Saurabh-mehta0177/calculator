@@ -11,6 +11,6 @@ keywords: [ 'Simple Interest Calculator', 'Simple Interest Formula', 'Simple Int
 
 alternates: { canonical: '/simple-interest-calculator', },
 
-openGraph: { title: 'Free Simple Interest Calculator | FinanceTools', description: 'Calculate simple interest, total investment value and interest earned instantly with our free online calculator.', type: 'website', }, }
+openGraph: { title: 'Free Simple Interest Calculator | SmartMoneyTools', description: 'Calculate simple interest, total investment value and interest earned instantly with our free online calculator.', type: 'website', }, }
 
 export default function SimpleInterestPage() { return <SimpleInterestCalculator /> }
