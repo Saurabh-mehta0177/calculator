@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    'Use free financial calculators to calculate EMI, SIP, FD, RD, GST and loan payments. Plan investments, estimate returns and make smarter financial decisions with Smart Money Tools.',
+    'Use free EMI, SIP, FD, RD, GST and loan calculators to estimate returns, plan investments and make smarter financial decisions with SmartMoneyTools.',
 
   applicationName: 'SmartMoneyTools',
 
