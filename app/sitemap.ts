@@ -18,6 +18,8 @@ const pages = [
   // Important Pages
   { path: "/about/", priority: 0.6, changeFrequency: "monthly" as const },
   { path: "/contact/", priority: 0.5, changeFrequency: "monthly" as const },
+  { path: "/disclaimer/", priority: 0.5, changeFrequency: "yearly" as const },
+  { path: "/privacy-policy/", priority: 0.5, changeFrequency: "yearly" as const },
 
   // Unique Money Tools
   { path: "/financial-regret/", priority: 0.8, changeFrequency: "monthly" as const },
