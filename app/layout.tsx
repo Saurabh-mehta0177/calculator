@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   creator: "SmartMoneyTools",
   publisher: "SmartMoneyTools",
 
-  alternates: {
-    canonical: "/",
-  },
+  // alternates: {
+  //   canonical: "/",
+  // },
 
   icons: {
     icon: "/icon.png",

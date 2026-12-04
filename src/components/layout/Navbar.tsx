@@ -68,7 +68,7 @@ const moneyToolLinks = [
   },
   {
     name: "Money's Future",
-    href: "/Moneyfuture",
+    href: "/moneyfuture",
     icon: "🚀",
     color: "from-green-500 to-emerald-500",
   },
