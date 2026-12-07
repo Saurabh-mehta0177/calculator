@@ -102,7 +102,7 @@ const pages = [
   { path: "/financial-regret/", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/money-leak-detector/", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/money-time-machine/", priority: 0.8, changeFrequency: "monthly" as const },
-  { path: "/Moneyfuture/", priority: 0.8, changeFrequency: "monthly" as const },
+  { path: "/moneyfuture/", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/one-rupee-challenge/", priority: 0.8, changeFrequency: "monthly" as const },
 
   // Savings & Investment Calculators
