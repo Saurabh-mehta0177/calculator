@@ -4,11 +4,6 @@
     <loc>https://smartmoneytools.xyz/</loc>
   </url>
 
-  
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://smartmoneytools.xyz/</loc>
-  </url>
   <url><loc>https://smartmoneytools.xyz/money-tools/</loc></url>
   <url><loc>https://smartmoneytools.xyz/tools/</loc></url>
   <url><loc>https://smartmoneytools.xyz/calculator/</loc></url>
@@ -43,4 +38,3 @@
   <url><loc>https://smartmoneytools.xyz/compare/sip-vs-lumpsum/</loc></url>
   <url><loc>https://smartmoneytools.xyz/compare/ppf-vs-sip/</loc></url>
 </urlset> 
-</urlset>
