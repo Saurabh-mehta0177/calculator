@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://smartmoneytools.xyz/sitemap.xml',
+    sitemap: 'https://smartmoneytools.xyz/sitemap-test.xml',
   }
 }
