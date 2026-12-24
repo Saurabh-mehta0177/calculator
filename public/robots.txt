@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://www.smartmoneytools.xyz/sitemap.xml
+Sitemap: https://smartmoneytools.xyz/sitemap.xml
