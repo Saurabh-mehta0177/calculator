@@ -1,10 +1,10 @@
-
 import type { MetadataRoute } from 'next'
 
 export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.smartmoneytools.xyz'
+  // Yahan se 'www.' hata diya gaya hai
+  const baseUrl = 'https://smartmoneytools.xyz'
 
   const pages = [
     ['', 'weekly', 1.0],
